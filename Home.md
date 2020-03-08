@@ -20,16 +20,16 @@ There are still numerous features that need to be added to the application and t
 
 ## Frontend 
 
-[React](https://reactjs.org/)
-[Apollo Client](https://www.apollographql.com/docs/react/)
+[React](https://reactjs.org/)<br>
+[Apollo Client](https://www.apollographql.com/docs/react/)<br>
 [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
 ## Backend 
 
-[MongoDB](https://www.mongodb.com/)
-[Express](https://expressjs.com/)
-[Node.js](https://nodejs.org/en/)
-[GraphQL](https://graphql.org/)
+[MongoDB](https://www.mongodb.com/)<br>
+[Express](https://expressjs.com/)<br>
+[Node.js](https://nodejs.org/en/)<br>
+[GraphQL](https://graphql.org/)<br>
 [Apollo Server](https://www.apollographql.com/docs/apollo-server/)
 
 
